@@ -30,3 +30,65 @@ body {
 #dark-toggle:checked ~ label div.toggle-circle {
   @apply translate-x-3;
 }
+
+.nav-shell {
+  @apply min-w-0;
+}
+
+.nav-link {
+  @apply relative flex min-h-[58px] items-center gap-2 overflow-hidden rounded-xl px-3 py-2 text-xs font-bold transition duration-300;
+}
+
+.nav-number {
+  @apply flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-[9px] tracking-wider transition duration-300;
+}
+
+.nav-link-home {
+  @apply text-emerald-700 hover:bg-emerald-50 dark:text-emerald-300 dark:hover:bg-emerald-900/30;
+}
+.nav-link-home .nav-number { @apply bg-emerald-100 text-emerald-700 dark:bg-emerald-900 dark:text-emerald-300; }
+.nav-link-home.nav-active { @apply bg-emerald-500 text-white shadow-lg shadow-emerald-500/25; }
+.nav-link-home.nav-active .nav-number { @apply bg-white/20 text-white; }
+
+.nav-link-about {
+  @apply text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-900/30;
+}
+.nav-link-about .nav-number { @apply border border-sky-300 text-sky-700 dark:border-sky-700 dark:text-sky-300; }
+.nav-link-about.nav-active { @apply border-b-2 border-sky-500 bg-sky-50/70 text-sky-800 dark:bg-sky-950/40 dark:text-sky-200; }
+
+.nav-link-portfolio {
+  @apply text-amber-700 hover:bg-amber-50 dark:text-amber-300 dark:hover:bg-amber-900/30;
+}
+.nav-link-portfolio .nav-number { @apply rounded-full bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-300; }
+.nav-link-portfolio.nav-active { @apply bg-amber-400 text-slate-950 shadow-lg shadow-amber-500/20; }
+.nav-link-portfolio.nav-active .nav-number { @apply bg-slate-950/10 text-slate-950; }
+
+.nav-link-clients {
+  @apply text-violet-700 hover:bg-violet-50 dark:text-violet-300 dark:hover:bg-violet-900/30;
+}
+.nav-link-clients .nav-number { @apply bg-violet-100 text-violet-700 dark:bg-violet-900 dark:text-violet-300; }
+.nav-link-clients.nav-active { @apply border border-violet-300 bg-violet-50 text-violet-800 dark:border-violet-700 dark:bg-violet-950/50 dark:text-violet-200; }
+
+.nav-link-blog {
+  @apply text-rose-700 hover:bg-rose-50 dark:text-rose-300 dark:hover:bg-rose-900/30;
+}
+.nav-link-blog .nav-number { @apply rotate-3 bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300; }
+.nav-link-blog.nav-active { @apply rounded-br-3xl rounded-tl-3xl bg-rose-500 text-white shadow-lg shadow-rose-500/20; }
+.nav-link-blog.nav-active .nav-number { @apply bg-white/20 text-white; }
+
+.nav-link-contact {
+  @apply text-blue-700 hover:bg-blue-50 dark:text-blue-300 dark:hover:bg-blue-900/30;
+}
+.nav-link-contact .nav-number { @apply border-l-2 border-blue-500 bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-300; }
+.nav-link-contact.nav-active { @apply bg-blue-600 text-white shadow-lg shadow-blue-500/25; }
+.nav-link-contact.nav-active .nav-number { @apply border-white/60 bg-white/15 text-white; }
+
+@media (min-width: 1024px) {
+  .nav-link {
+    @apply min-h-0 flex-col gap-0 rounded-lg px-2 py-1.5 text-[11px];
+  }
+  .nav-number {
+    @apply mb-0.5 h-5 w-5 rounded-md text-[8px];
+  }
+  .nav-link-portfolio .nav-number { @apply rounded-full; }
+}

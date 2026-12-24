@@ -24,13 +24,44 @@ hamburger.addEventListener('click', function () {
   navMenu.classList.toggle('hidden');
 });
 
-// Klik di luar hamburger
+// Klik di luar hamburger dan menu
 window.addEventListener('click', function (e) {
-  if (e.target != hamburger && e.target != navMenu) {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
     hamburger.classList.remove('hamburger-active');
     navMenu.classList.add('hidden');
   }
 });
+
+// Tutup menu otomatis setelah memilih tautan
+navMenu.querySelectorAll('a[data-nav]').forEach((link) => {
+  link.addEventListener('click', function () {
+    hamburger.classList.remove('hamburger-active');
+    navMenu.classList.add('hidden');
+  });
+});
+
+// Tandai menu yang aktif sesuai section
+const navLinks = document.querySelectorAll('a[data-nav]');
+const sections = document.querySelectorAll('section[id]');
+
+const setActiveNav = (sectionId) => {
+  navLinks.forEach((link) => {
+    link.classList.toggle('nav-active', link.dataset.nav === sectionId);
+  });
+};
+
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    const visible = entries
+      .filter((entry) => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+    if (visible) setActiveNav(visible.target.id);
+  },
+  { rootMargin: '-20% 0px -55% 0px', threshold: [0.1, 0.25, 0.5] }
+);
+
+sections.forEach((section) => sectionObserver.observe(section));
 
 // Darkmode toggle
 const darkToggle = document.querySelector('#dark-toggle');
@@ -46,7 +77,7 @@ darkToggle.addEventListener('click', function () {
   }
 });
 
-// pindahkan posisi toggle sesuai mode
+// Pindahkan posisi toggle sesuai mode
 if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
   darkToggle.checked = true;
 } else {
