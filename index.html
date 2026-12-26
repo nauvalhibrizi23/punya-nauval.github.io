@@ -598,29 +598,43 @@
             <div class="overflow-hidden rounded-md shadow-md">
               <img src="dist/img/portfolio/1.jpeg" alt="Sertifikat Seminar Nasional 1" width="w-full" />
             </div>
-            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional 1</h3>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional </h3>
             <p class="text-base font-medium text-secondary">"Transformasi Digital di Era Society 5.0: Mempgfatan Produktivitas dan Inovasi"</p>
           </div>
           <div class="mb-12 p-4 md:w-1/2">
             <div class="overflow-hidden rounded-md shadow-md">
               <img src="dist/img/portfolio/2.jpeg" alt="Sertifikat Seminar Nasional 2" width="w-full" />
             </div>
-            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional 2</h3>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional </h3>
             <p class="text-base font-medium text-secondary">"Sinergi Dunia Pendidikan dan Psikologi: Memperkuat Akar Kesehatan Mental dalam Pendidikan"</p>
           </div>
           <div class="mb-12 p-4 md:w-1/2">
             <div class="overflow-hidden rounded-md shadow-md">
               <img src="dist/img/portfolio/3.jpeg" alt="Sertifikat Seminar Nasional 3" width="w-full" />
             </div>
-            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional 3</h3>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional </h3>
             <p class="text-base font-medium text-secondary">Shaping the Future of Digital Illustration in the AI Era: Creativity, Copyright and Ethics</p>
           </div>
           <div class="mb-12 p-4 md:w-1/2">
             <div class="overflow-hidden rounded-md shadow-md">
               <img src="dist/img/portfolio/4.jpeg" alt="Sertifikat Seminar Nasional 4" width="w-full" />
             </div>
-            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional 4</h3>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Seminar Nasional </h3>
             <p class="text-base font-medium text-secondary">"Penguatan Jiwa Kepemimpinan Mahasiswa Yang Kolaboratif".</p>
+          </div>
+          <div class="mb-12 p-4 md:w-1/2">
+            <div class="overflow-hidden rounded-md shadow-md">
+              <img src="dist/img/portfolio/5.jpg" alt="Sertifikat Seminar Nasional 5" width="w-full" />
+            </div>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Peserta Lomba WEBDEV </h3>
+            <p class="text-base font-medium text-secondary">"Lomba WEBDEV Di UMK Kudus".</p>
+          </div>
+           <div class="mb-12 p-4 md:w-1/2">
+            <div class="overflow-hidden rounded-md shadow-md">
+              <img src="dist/img/portfolio/6.jpg" alt="Sertifikat Seminar Nasional 6" width="w-full" />
+            </div>
+            <h3 class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white">Sertifikat Pelatihan DICODING</h3>
+            <p class="text-base font-medium text-secondary">"Lomba WEBDEV Di UMK Kudus".</p>
           </div>
         </div>
       </div>
@@ -650,7 +664,7 @@
               <img src="dist/img/clients/Pramuka.png" alt="Pramuka" />
             </a>
             <a href="#" data-organization="HMPSIF" data-logo="dist/img/clients/HMPSIF.png" data-memories="dist/img/kenanganhmpsif/HMPSIF.png|dist/img/kenanganhmpsif/hmpsif1.jpg|dist/img/kenanganhmpsif/hmpsif2.jpg|dist/img/kenanganhmpsif/hmpsif3.jpg|dist/img/kenanganhmpsif/hmpsif4.jpg" aria-label="Lihat kenangan acara HMPSIF" class="organization-memory mx-4 max-w-[120px] py-4 opacity-60 grayscale transition duration-500 hover:opacity-100 hover:grayscale-0 lg:mx-6 xl:mx-8">
-              <img src="dist/img/clients/HMPSIF.png" alt="HMPSIF" />
+              <img src="dist/img/kenanganhmpsif/HMPSIF.png" alt="HMPSIF" />
             </a>
             <a href="#" data-organization="MATARNA" data-logo="dist/img/clients/MATARNA.png" data-memories="dist/img/kenanganmatarna/MATARNA.png|dist/img/kenanganmatarna/matarna1.jpg|dist/img/kenanganmatarna/matarna2.jpg|dist/img/kenanganmatarna/matarna3.jpg|dist/img/kenanganmatarna/matarna4.jpg|dist/img/kenanganmatarna/matarna5.jpg" aria-label="Lihat kenangan acara MATARNA" class="organization-memory mx-4 max-w-[120px] py-4 opacity-60 grayscale transition duration-500 hover:opacity-100 hover:grayscale-0 lg:mx-6 xl:mx-8">
               <img src="dist/img/clients/MATARNA.png" alt="MATARNA" />
@@ -982,12 +996,12 @@
           organizationMemories = (link.dataset.memories || '').split('|').filter(Boolean);
           currentOrganizationMemory = 0;
           showOrganizationMemory();
-
+   
           organizationMemoryDialog.showModal();
         });
       });
 
-      organizationMemoryPrevious.addEventListener('click', () => {
+       organizationMemoryPrevious.addEventListener('click', () => {
         if (currentOrganizationMemory > 0) {
           currentOrganizationMemory -= 1;
           showOrganizationMemory();
